@@ -10,7 +10,7 @@ import com.krakedev.artesanal.Maquina;
 public class TestRecargarCervezaJUnit {
 	@Test
 	public void testRecargaExistosa() {
-		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000, "pls");
+		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000);
 		boolean resultado;
 		resultado = rubia.recargarCerveza(3000);
 		assertTrue(resultado);
@@ -18,7 +18,7 @@ public class TestRecargarCervezaJUnit {
 	}
 	@Test
 	public void testRecargaFallidaDesborde() {
-		Maquina negra= new Maquina("Club","Cerveza Fria" ,0.03,8000, "nrg");
+		Maquina negra= new Maquina("Club","Cerveza Fria" ,0.03,8000);
 		boolean resultado;
 		negra.recargarCerveza(7000);
 		resultado = negra.recargarCerveza(1000);

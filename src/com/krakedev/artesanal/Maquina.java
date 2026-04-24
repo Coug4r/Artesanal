@@ -8,14 +8,15 @@ public class Maquina {
 	private double cantidadActual;
 	private String codigo;
 	
-	public Maquina(String nombreCerveza, String descripcion, double precioPorMl, double capacidadMaxima, String codigo) {
+	public Maquina(){}
+	
+	public Maquina(String nombreCerveza, String descripcion, double precioPorMl, double capacidadMaxima) {
 		super();
 		this.nombreCerveza = nombreCerveza;
 		this.descripcion = descripcion;
 		this.precioPorMl = precioPorMl;
 		this.capacidadMaxima = capacidadMaxima;
 		this.cantidadActual = 0;
-		this.codigo = codigo;
 	}
 	
 	public Maquina(String nombreCerveza, String descripcion, double precioPorMl, String codigo) {

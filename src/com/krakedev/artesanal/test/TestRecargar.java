@@ -7,7 +7,7 @@ public class TestRecargar {
 		
 		boolean resultado;
 		
-		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000,"rb");
+		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000);
 		System.out.println("******Estado inicial******");
 		rubia.imprimir();
 		System.out.println("******Recarga 1******");

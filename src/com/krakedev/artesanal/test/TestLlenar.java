@@ -4,7 +4,7 @@ import com.krakedev.artesanal.Maquina;
 
 public class TestLlenar {
 	public static void main(String arg[]) {
-		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000,"pls");
+		Maquina rubia = new Maquina("Pilsener","Cerveza Fria" ,0.02,8000);
 		rubia.imprimir();
 		rubia.llenarMaquina();
 		rubia.imprimir();
